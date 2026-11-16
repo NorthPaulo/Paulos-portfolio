@@ -14,11 +14,7 @@
 <meta property="og:url" content="https://pauloseabra.com/project-pass-id.html">
 <meta property="og:image" content="https://pauloseabra.com/images/social-share-logo.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..600&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="interior.css">
 </head>
 <body id="top">
 <div class="site-header">
@@ -63,10 +59,10 @@
   <div class="imodule reveal">
     <div class="igrid">
       <p class="projects-eyebrow project-masthead__eyebrow">Politidirektoratet &middot; Pass &amp; ID</p>
-      <h1 class="masthead__title masthead__title--editorial">Designing one connected service for citizens and police</h1>
-      <p class="deck project-masthead__dek">Applying for a Norwegian passport or national ID card involves more than filling in an application.</p>
+      <h1 class="masthead__title masthead__title--editorial">Designing a connected passport and ID service</h1>
+      <p class="deck project-masthead__dek">Applying for a Norwegian passport or national ID card begins with booking an appointment and continues through biometric capture and police case handling.</p>
       <figure class="media media--wide media--natural project-evidence">
-        <img src="images/01-politi-kiosk-in-use.webp" alt="Citizen at a biometric kiosk, with the officer workstation in the background." width="1800" height="1125">
+        <img src="images/01-politi-kiosk-in-use.webp" srcset="images/01-politi-kiosk-in-use-1200.webp 1200w, images/01-politi-kiosk-in-use.webp 1800w" sizes="(max-width: 700px) calc(100vw - 40px), min(calc(100vw - 48px), 1160px)" alt="Citizen at a biometric kiosk, with the officer workstation in the background." width="1800" height="1125">
       </figure>
     </div>
   </div>
@@ -74,38 +70,38 @@
   <div class="imodule reveal">
     <div class="igrid">
       <div class="prose project-narrative">
-        <p>Citizens interact with biometric equipment to capture their photograph, fingerprints and signature, while police officers use that information to process the case.</p>
-        <p>For two and a half years, I worked on both sides of this service, designing how citizens interacted with the biometric equipment and how police officers understood and used the information it captured.</p>
+        <p>For two and a half years, I worked across the Norwegian Police’s Pass &amp; ID programme. I designed the new appointment booking system on politiet.no and worked on the biometric experience for citizens and the tools used by police officers. The project brought together digital services, physical equipment and operational processes under demanding security and legal requirements.</p>
+        <p>The design challenge was to make this complex service understandable at every point of use. Citizens needed guidance through unfamiliar biometric procedures and control where it mattered. Police officers needed to see what the system was doing and know how to respond when something went wrong. Clear status information and useful error messages were essential.</p>
         <h2>One service, several connected parts</h2>
         <p>The biometric kiosk and the tools used by police officers could not be designed independently.</p>
         <p>What happened during biometric capture affected what officers could see and do later. Hardware capabilities shaped the interactions, while security requirements, legislation and police procedures determined what information could be shown and how exceptions should be handled.</p>
-        <p>I worked with users, police representatives, international authorities, EU legal experts and development teams responsible for both the hardware and digital services.</p>
+        <p>I worked with users, police representatives, international authorities, EU legal experts and development teams responsible for the hardware and digital services.</p>
         <p>We mapped the relationships between people, equipment, information and systems to understand how decisions in one part of the service affected the others.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="imodule reveal">
+    <div class="igrid">
+      <figure class="media media--wide media--natural">
+        <img src="images/03-politi-workshop-prototype-review.webp" srcset="images/03-politi-workshop-prototype-review-1200.webp 1200w, images/03-politi-workshop-prototype-review.webp 1418w" sizes="(max-width: 700px) calc(100vw - 40px), min(calc(100vw - 48px), 1160px)" alt="Project team in a workshop, mapping the service around a wall of notes and screens." width="1418" height="1053" loading="lazy">
+      </figure>
+    </div>
+  </div>
+
+  <div class="imodule reveal">
+    <div class="igrid">
+      <div class="prose project-narrative">
         <h2>Giving people control over their passport photo</h2>
         <p>The police initially wanted biometric capture to run as automatically as possible.</p>
-        <p>Once a photograph met the technical requirements, the system would accept it and move to the next step without interruption.</p>
+        <p>In the proposed flow, a photograph that met the technical requirements would be accepted and the system would move to the next step without interruption.</p>
         <p>I questioned that assumption and tested the proposed flow with users.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="imodule reveal">
-    <div class="igrid">
-      <figure class="media media--wide media--natural">
-        <img src="images/03-politi-workshop-prototype-review.webp" alt="Project team in a workshop, mapping the service around a wall of notes and screens." width="1418" height="1053" loading="lazy">
-      </figure>
-    </div>
-  </div>
-
-  <div class="imodule reveal">
-    <div class="igrid">
-      <div class="prose project-narrative">
-        <p>The findings were clear. People expected to see the photograph before continuing and wanted the opportunity to take another.</p>
-        <p>This mattered because the photograph would appear on an identity document they might use for many years.</p>
-        <p>The research led to a change in the flow. Instead of automatically accepting a technically valid photograph, the service introduced an explicit step where users could review it and choose to accept or retake it.</p>
-        <p>The additional interaction gave people control over something they considered important.</p>
+        <p>People expected to see their photograph before continuing and wanted the opportunity to take another. This mattered because the photograph would appear on an identity document they might use for many years.</p>
+        <p>The research changed the flow. Instead of automatically accepting a technically valid photograph, the service introduced a step where people could review it and choose to accept or retake it.</p>
         <h2>Designing biometric capture for children</h2>
-        <p>Testing also showed that the standard interaction did not work equally well for young children.</p>
+        <p>Testing showed that the standard interaction did not work equally well for young children.</p>
+        <p>They did not always understand the instructions or follow them at the right moment. Getting them to look directly towards the camera was particularly difficult.</p>
+        <p>I developed a concept with playful visual cues close to the camera to attract their attention. One version used a tiger positioned near the lens.</p>
       </div>
     </div>
   </div>
@@ -113,7 +109,7 @@
   <div class="imodule reveal">
     <div class="igrid">
       <figure class="media media--wide media--natural">
-        <img src="images/04-politi-fingerprint-capture-interface.webp" alt="Fingerprint capture screen showing a quality score for each finger." width="1680" height="1050" loading="lazy">
+        <img src="images/06-politi-child-mode-sketch.webp" srcset="images/06-politi-child-mode-sketch-1200.webp 1200w, images/06-politi-child-mode-sketch.webp 1444w" sizes="(max-width: 700px) calc(100vw - 40px), min(calc(100vw - 48px), 1160px)" alt="Child-mode concept sketch: a tiger placed close to the camera to draw a child's attention." width="1444" height="1082" loading="lazy">
       </figure>
     </div>
   </div>
@@ -121,32 +117,10 @@
   <div class="imodule reveal">
     <div class="igrid">
       <div class="prose project-narrative">
-        <p>The capture process relied on instructions that children could not always understand or follow at the right moment. In particular, getting them to look directly towards the camera was difficult.</p>
-        <p>I developed a concept specifically for children, introducing playful visual cues around the camera to attract their attention.</p>
-        <p>One version used a tiger positioned close to the lens.</p>
-        <p>During testing, these visual cues helped children look towards the camera more reliably, making it easier to capture a suitable photograph.</p>
-        <p>The concept was tested and taken forward as a way to adapt biometric capture to children's behaviour rather than expecting them to follow the same interaction as adults.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="imodule reveal">
-    <div class="igrid">
-      <figure class="media media--wide media--natural">
-        <img src="images/05-politi-photo-capture-interface.webp" alt="Photo review screen with image adjustment tools and capture, cancel and next controls." width="1612" height="1075" loading="lazy">
-      </figure>
-    </div>
-  </div>
-
-  <div class="imodule reveal">
-    <div class="igrid">
-      <div class="prose project-narrative">
+        <p>During testing, these cues helped children look towards the camera more reliably, making it easier to capture a suitable photograph.</p>
+        <p>The concept was taken forward as a way to adapt biometric capture to children’s behaviour rather than expecting them to follow the same instructions as adults.</p>
         <h2>Supporting police officers within strict limits</h2>
-        <p>On the police side, the challenge was different.</p>
-        <p>Officers needed to understand the status of biometric capture, identify problems and know when to continue or intervene.</p>
-        <p>But the systems handled sensitive identity and biometric information. Security, confidentiality and legal requirements limited what information could be displayed and how it could be used.</p>
-        <p>The design work involved finding ways to give officers the information they needed without compromising those requirements.</p>
-        <p>Accessibility was another demanding constraint. The programme targeted WCAG AAA, influencing interaction design, language and visual presentation throughout the service.</p>
+        <p>Police officers faced a different challenge. They needed to understand the status of biometric capture, identify problems and know when to continue or intervene.</p>
       </div>
     </div>
   </div>
@@ -154,7 +128,7 @@
   <div class="imodule reveal">
     <div class="igrid">
       <figure class="media media--wide media--natural">
-        <img src="images/06-politi-child-mode-sketch.webp" alt="Child-mode concept sketch: a tiger placed close to the camera to draw a child's attention." width="1444" height="1082" loading="lazy">
+        <img src="images/05-politi-photo-capture-interface.webp" srcset="images/05-politi-photo-capture-interface-1200.webp 1200w, images/05-politi-photo-capture-interface.webp 1612w" sizes="(max-width: 700px) calc(100vw - 40px), min(calc(100vw - 48px), 1160px)" alt="Photo review screen with image adjustment tools and capture, cancel and next controls." width="1612" height="1075" loading="lazy">
       </figure>
     </div>
   </div>
@@ -162,11 +136,28 @@
   <div class="imodule reveal">
     <div class="igrid">
       <div class="prose project-narrative">
+        <p>The systems handled sensitive identity and biometric information. Security, confidentiality and legal requirements constrained what could be displayed and how exceptions could be handled.</p>
+        <p>I paid particular attention to system feedback and error handling. Instead of simply reporting a problem, messages explained what had happened and what officers needed to do next. This helped them resolve issues and continue their work instead of getting stuck.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="imodule reveal">
+    <div class="igrid">
+      <figure class="media media--wide media--natural">
+        <img src="images/04-politi-fingerprint-capture-interface.webp" srcset="images/04-politi-fingerprint-capture-interface-1200.webp 1200w, images/04-politi-fingerprint-capture-interface.webp 1680w" sizes="(max-width: 700px) calc(100vw - 40px), min(calc(100vw - 48px), 1160px)" alt="Fingerprint capture screen showing a quality score for each finger." width="1680" height="1050" loading="lazy">
+      </figure>
+    </div>
+  </div>
+
+  <div class="imodule reveal">
+    <div class="igrid">
+      <div class="prose project-narrative">
+        <p>Accessibility was another demanding constraint. The programme targeted WCAG AAA, influencing interaction design, language and visual presentation throughout the service.</p>
         <h2>Result</h2>
-        <p>The work connected the citizen experience and police operations within a service governed by strict technical, legal and security requirements.</p>
-        <p>Research led to specific changes in the interaction design. The photograph review became an explicit part of the capture process, while testing with children produced a different approach to guiding their attention towards the camera.</p>
-        <p>Across both citizen and officer interfaces, the design work addressed how people understood information, made decisions and continued when something required their attention.</p>
-        <p>The project showed why designing for the people using a service sometimes means questioning what appears to be the most efficient technical solution.</p>
+        <p>The new service gave citizens clearer guidance during biometric capture and officers more useful information when exceptions occurred.</p>
+        <p>Research changed the photograph capture flow so citizens could review and retake their picture rather than accept the first technically valid image. Testing with children led to a different approach to guiding their attention.</p>
+        <p>For police officers, clearer system feedback made it easier to understand problems and resolve them. Instead of reaching a dead end when something went wrong, they had the information needed to continue.</p>
       </div>
     </div>
   </div>
