@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pauloseabra.com/sitemap.xml
